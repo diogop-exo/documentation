@@ -19,6 +19,11 @@ A Declaração Mensal de Remunerações (DMR-AT) é a declaração mensal que re
 Tributária os rendimentos de cada trabalhador, as retenções de IRS e as contribuições obrigatórias
 desse mês
 
+.. note::
+    A DMR não inclui os recibos dos funcionários não residentes. Os salários destes funcionários
+    são declarados no :doc:`Modelo 30 <../invoicing/withholding_tax>`, que os lê dos recibos de
+    vencimento.
+
 Para a preparar aceda à app **Salários**, vá ao menu :menuselection:`Relatórios --> DMR`
 
 .. image:: dmr_dri/v19_dmr_menu.png
@@ -68,7 +73,7 @@ Terminada a revisão tem duas opções:
 DRI
 ===
 A Declaração de Remunerações Individual (DRI) utiliza o mesmo formato de registos (Cabeçalho,
-Estabelecimento, um registo por Funcionário e Totais) que a :doc:`Folha de Férias <mapa_seguros>`,
+Estabelecimento, um registo por Funcionário e Totais) que a :doc:`Folha de Férias <folha_de_ferias>`,
 mas em vez de ser dirigida a uma seguradora é dirigida à Segurança Social Direta e abrange todos os
 trabalhadores da empresa nesse mês, não apenas os cobertos por uma apólice de seguro
 
@@ -89,3 +94,8 @@ trabalhador, incluindo os dias trabalhados e o valor de vencimento desse mês
    :align: center
 
 Carregue em **Exportar TXT** para obter o ficheiro pronto a entregar à Segurança Social
+
+.. note::
+    As empresas que aderiram à Simplificação do Ciclo Contributivo (SCC) já não entregam a DRI: os
+    valores de remuneração são comunicados diretamente à Segurança Social a partir do Odoo. Veja
+    :doc:`Segurança Social - Ciclo Contributivo <seguranca_social_scc>`
